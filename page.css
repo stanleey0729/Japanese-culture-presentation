@@ -1,0 +1,78 @@
+.back-link{
+  display:inline-block;
+  margin-bottom:28px;
+  font-size:0.85rem;
+  color:var(--sumi);
+  text-decoration:none;
+  border-bottom:1px solid var(--aka);
+  padding-bottom:2px;
+}
+.back-link:hover{ color:var(--aka); }
+
+.page-header{ margin-bottom:28px; }
+.page-title{
+  font-size:clamp(2rem, 5vw, 3rem);
+  margin:4px 0 0;
+}
+
+.page-hero{
+  width:100%;
+  aspect-ratio: 16/7;
+  overflow:hidden;
+  border:2px solid var(--sumi);
+  box-shadow: 4px 4px 0 var(--sumi);
+  margin-bottom:36px;
+}
+.page-hero img{ width:100%; height:100%; object-fit:cover; display:block; }
+
+.page-body{
+  max-width:760px;
+  font-size:1.05rem;
+  line-height:1.85;
+}
+.page-body p{ margin-bottom:20px; }
+
+.fact-grid{
+  display:grid;
+  grid-template-columns:repeat(auto-fit, minmax(150px,1fr));
+  gap:14px;
+  margin:28px 0;
+}
+.fact{
+  background:#FBF7ED;
+  border:2px solid var(--sumi);
+  box-shadow:3px 3px 0 var(--sumi);
+  padding:14px 16px;
+  display:flex; flex-direction:column; gap:4px;
+}
+.fact-label{ font-size:0.68rem; letter-spacing:0.15em; text-transform:uppercase; color:var(--matcha); font-weight:700; }
+.fact-value{ font-family:'Shippori Mincho', serif; font-size:1.1rem; font-weight:700; }
+
+.highlight-list{
+  list-style:none; margin:24px 0; padding:0;
+  display:grid; gap:14px;
+}
+.highlight-list li{
+  background:#FBF7ED;
+  border-left:4px solid var(--aka);
+  border-top:1px solid var(--paper-line);
+  border-right:1px solid var(--paper-line);
+  border-bottom:1px solid var(--paper-line);
+  padding:14px 18px;
+}
+.highlight-list strong{ font-family:'Shippori Mincho', serif; display:block; margin-bottom:4px; }
+
+.page-nav{
+  margin-top:56px;
+  padding-top:24px;
+  border-top:1px solid var(--paper-line);
+  display:flex; justify-content:flex-end;
+}
+.page-nav a{
+  font-family:'Shippori Mincho', serif;
+  font-weight:700;
+  color:var(--aka);
+  text-decoration:none;
+  font-size:1.05rem;
+}
+.page-nav a:hover{ text-decoration:underline; }
